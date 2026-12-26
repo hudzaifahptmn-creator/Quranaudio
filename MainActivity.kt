@@ -43,7 +43,7 @@ class AdhanJsBridge(private val activity: AppCompatActivity) {
 
 class MainActivity : AppCompatActivity() {
     companion object {
-        private const val APP_URL = "https://red-moon-c348.hudzaifahptmn.workers.dev/"
+        private const val APP_URL = "https://quran-audio-web.vercel.app/"
         private const val REQ_PERMS = 101
     }
 
