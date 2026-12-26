@@ -26,6 +26,7 @@ jobs:
           mv strings.xml styles.xml app/src/main/res/values/
           mv ic_launcher_qamp.xml app/src/main/res/drawable/
           [ -f proguard-rules.pro ] && mv proguard-rules.pro app/ || true
+          [ -f adhan.mp3 ] && mv adhan.mp3 app/src/main/res/raw/ || true
 
           cat << 'ROOTGRADLE' > build.gradle.kts
           plugins {
